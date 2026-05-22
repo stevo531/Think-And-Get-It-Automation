@@ -20,4 +20,16 @@ public class LoginPage {
         page.click("button[type='submit']");
         page.waitForURL("**/home");
     }
+    public void loginForInvalid(String email, String password) {
+        page.click("text=Sign in");
+        page.fill("input[type='email']", email);
+        page.fill("input[type='password']", password);
+        page.click("button[type='submit']");
+    }
+
+    public void loginWithEmptyField(String email) {
+        page.click("text=Sign in");
+        page.fill("input[type='email']", email);
+        page.click("button[type='submit']");
+    }
 }
