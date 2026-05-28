@@ -28,6 +28,7 @@ public class LoginFlow {
         loginPage.navigate();
         loginPage.loginForInvalid(email, password);
     }
+
     public void loginWithEmptyPassword() {
         String email = ConfigLoader.get("invalid_email");
         loginPage.navigate();

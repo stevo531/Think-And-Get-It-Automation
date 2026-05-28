@@ -8,11 +8,11 @@ import pages.ShopPage;
 
 import java.util.List;
 
-public class ShoppingTest extends BaseTest {
+public class ShopBagTest extends BaseTest {
     private ShopProductFlow shopProductFlow;
     private ShopPage shopPage;
     @Test
-    public void testShoppingBag() {
+    public void ShopBagTest() {
         shopProductFlow = new ShopProductFlow(page);
         shopProductFlow.shopBag();
        // Assert.assertTrue("Shopping failed", shopProductFlow.isShopBagSuccessful());
